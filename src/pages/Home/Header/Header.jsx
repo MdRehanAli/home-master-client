@@ -1,4 +1,5 @@
 import { Navigation, Pagination, Scrollbar, A11y } from 'swiper/modules';
+import Marquee from "react-fast-marquee";
 
 import { Swiper, SwiperSlide } from 'swiper/react';
 
@@ -11,10 +12,11 @@ import img1 from '../../../../src/assets/images/banner/1.jpg'
 import img2 from '../../../../src/assets/images/banner/2.jpg'
 import img3 from '../../../../src/assets/images/banner/3.jpg'
 import img4 from '../../../../src/assets/images/banner/4.jpg'
+import { Link } from 'react-router-dom';
 
 const Header = () => {
     return (
-        <div className='relative'>
+        <div className='relative max-w-7xl mx-auto'>
             <div>
                 <Swiper
                     modules={[Navigation, Pagination, Scrollbar, A11y]}
@@ -26,24 +28,82 @@ const Header = () => {
                     onSwiper={(swiper) => console.log(swiper)}
                     onSlideChange={() => console.log('slide change')}
                 >
-                    <SwiperSlide>
+                    <SwiperSlide className='relative'>
                         <img src={img1} alt="img1" className='w-full rounded-xl max-h-screen' />
+                        <div className="absolute w-full h-full left-0  top-0  bg-gradient-to-r from-[#151515] to-[rgba(21, 21, 21, 0.00)] rounded-xl">
+                            <div className='flex justify-center items-center h-full w-full'>
+                                <div className='text-white space-y-10 flex items-center flex-col justify-center'>
+                                    <h2></h2>
+                                    <h3 className='w-3/5 lg:w-1/2'>
+                                    <Marquee pauseOnHover={true} speed={50} className="text-2xl lg:text-5xl font-bold overflow-hidden">Building Dreams, Repairing Realities.
+                                    </Marquee>
+                                    </h3>
+                                    <p className='w-4/5 lg:w-3/5 text-center text-sm lg:text-xl'>Welcome to Home Master, your trusted partner in home improvement. From minor repairs to major renovations, we are here to bring your vision to life. With skilled craftsmen and a dedication to excellence, we will ensure your home is a place of comfort and pride. Lets get started!</p>
+                                    <div className=''>
+                                        <Link to="/services" className='btn btn-info hover:bg-orange-400 mr-5'>Our Services</Link>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </SwiperSlide>
-                    <SwiperSlide>
+                    <SwiperSlide className='relative'>
                         <img src={img2} alt="img2" className='w-full rounded-xl max-h-screen' />
+                        <div className="absolute w-full h-full left-0  top-0  bg-gradient-to-r from-[#151515] to-[rgba(21, 21, 21, 0.00)] rounded-xl">
+                            <div className='flex justify-center items-center h-full w-full'>
+                                <div className='text-white space-y-10 flex items-center flex-col justify-center'>
+                                    <h2></h2>
+                                    <h3 className='w-1/2'>
+                                    <Marquee pauseOnHover={true} speed={50} className=" text-5xl font-bold overflow-hidden">Building Dreams, Repairing Realities.
+                                    </Marquee>
+                                    </h3>
+                                    <p className='w-3/5 text-center text-xl'>Welcome to Home Master, your trusted partner in home improvement. From minor repairs to major renovations, we are here to bring your vision to life. With skilled craftsmen and a dedication to excellence, we will ensure your home is a place of comfort and pride. Lets get started!</p>
+                                    <div className=''>
+                                        <Link to="/services" className='btn btn-info hover:bg-orange-400 mr-5'>Our Services</Link>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </SwiperSlide>
-                    <SwiperSlide>
+                    <SwiperSlide className='relative'>
                         <img src={img3} alt="img3" className='w-full rounded-xl max-h-screen' />
+                        <div className="absolute w-full h-full left-0  top-0  bg-gradient-to-r from-[#151515] to-[rgba(21, 21, 21, 0.00)] rounded-xl">
+                            <div className='flex justify-center items-center h-full w-full'>
+                                <div className='text-white space-y-10 flex items-center flex-col justify-center'>
+                                    <h2></h2>
+                                    <h3 className='w-1/2'>
+                                    <Marquee pauseOnHover={true} speed={50} className=" text-5xl font-bold overflow-hidden">Building Dreams, Repairing Realities.
+                                    </Marquee>
+                                    </h3>
+                                    <p className='w-3/5 text-center text-xl'>Welcome to Home Master, your trusted partner in home improvement. From minor repairs to major renovations, we are here to bring your vision to life. With skilled craftsmen and a dedication to excellence, we will ensure your home is a place of comfort and pride. Lets get started!</p>
+                                    <div className=''>
+                                        <Link to="/services" className='btn btn-info hover:bg-orange-400 mr-5'>Our Services</Link>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </SwiperSlide>
-                    <SwiperSlide>
+                    <SwiperSlide className='relative'>
                         <img src={img4} alt="img4" className='w-full rounded-xl max-h-screen' />
+                        <div className="absolute w-full h-full left-0  top-0  bg-gradient-to-r from-[#151515] to-[rgba(21, 21, 21, 0.00)] rounded-xl">
+                            <div className='flex justify-center items-center h-full w-full'>
+                                <div className='text-white space-y-10 flex items-center flex-col justify-center'>
+                                    <h2></h2>
+                                    <h3 className='w-1/2'>
+                                    <Marquee pauseOnHover={true} speed={50} className=" text-5xl font-bold overflow-hidden">Building Dreams, Repairing Realities.
+                                    </Marquee>
+                                    </h3>
+                                    <p className='w-3/5 text-center text-xl'>Welcome to Home Master, your trusted partner in home improvement. From minor repairs to major renovations, we are here to bring your vision to life. With skilled craftsmen and a dedication to excellence, we will ensure your home is a place of comfort and pride. Lets get started!</p>
+                                    <div className=''>
+                                        <Link to="/services" className='btn btn-info hover:bg-orange-400 mr-5'>Our Services</Link>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </SwiperSlide>
                     ...
                 </Swiper>
             </div>
-            <div className='absolute left-10'>
-                <h1 className='text-5xl'>Hello</h1>
-            </div>
+
         </div>
     );
 };
