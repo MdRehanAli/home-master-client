@@ -1,6 +1,5 @@
 [
     {
-        "_id": "1",
         "service_image": "https://i.ibb.co/Rjqt0LM/1.png",
         "service_name": "Plumbing Repair",
         "service_description": "Our plumbing repair service tackles a range of issues, from fixing leaks to unclogging drains efficiently. With skilled technicians and advanced tools, FixIt Plumbing Services ensures prompt and reliable solutions for your plumbing problems. Whether it's a minor repair or a major overhaul, trust us to restore functionality to your plumbing system with precision and care. Say goodbye to leaks and drainage issues with our expert plumbing services.",
@@ -9,7 +8,6 @@
         "service_price": "$80"
     },
     {
-        "_id": "2",
         "service_image": "https://i.ibb.co/TwrSps5/2.png",
         "service_name": "Electrical Wiring Inspection",
         "service_description": "Wired Up Electrical Solutions offers thorough electrical wiring inspections to ensure the safety and functionality of your home's electrical system. Our certified electricians meticulously examine wiring, outlets, and connections, identifying any potential hazards or deficiencies. With our comprehensive inspections, you can rest assured that your electrical system meets safety standards and operates efficiently. Don't compromise on safety—schedule an inspection with Wired Up Electrical Solutions today.",
@@ -18,7 +16,6 @@
         "service_price": "$100"
     },
     {
-        "_id": "3",
         "service_image": "https://i.ibb.co/VthzBX0/3.png",
         "service_name": "Roof Repair",
         "service_description": "Roof Masters specializes in roof repair services, addressing damages and leaks promptly and effectively. Our team of experienced roofers utilizes high-quality materials and proven techniques to restore the integrity of your roof. Whether it's shingle replacement, patching leaks, or fixing structural issues, we deliver durable solutions that withstand the elements. Protect your home from water damage and structural deterioration—trust Roof Masters for reliable roof repairs at competitive prices.",
@@ -27,7 +24,6 @@
         "service_price": "$150"
     },
     {
-        "_id": "4",
         "service_image": "https://i.ibb.co/Pg53wxq/4.png",
         "service_name": "HVAC Maintenance",
         "service_description": "CoolBreeze HVAC Services offers comprehensive HVAC maintenance to keep your heating and cooling systems running smoothly. Our skilled technicians conduct thorough inspections, cleaning, and tune-ups to optimize system performance and energy efficiency. With regular maintenance, you can prevent costly repairs, extend the lifespan of your HVAC equipment, and enjoy consistent comfort year-round. Trust CoolBreeze HVAC Services to keep your home comfortable and your HVAC system in top condition.",
@@ -36,7 +32,6 @@
         "service_price": "$120"
     },
     {
-        "_id": "5",
         "service_image": "https://i.ibb.co/Gv9M35V/5.png",
         "service_name": "Painting Services",
         "service_description": "FreshCoat Painting offers professional painting services to refresh the interior or exterior of your home. Our skilled painters use premium paints and meticulous techniques to achieve flawless results that enhance your home's aesthetics. Whether you need a single room painted or a full exterior makeover, we deliver exceptional craftsmanship and attention to detail. Transform your living space with vibrant colors and durable finishes—choose FreshCoat Painting for all your painting needs.",
@@ -45,7 +40,6 @@
         "service_price": "$200"
     },
     {
-        "_id": "6",
         "service_image": "https://i.ibb.co/s9nCw9d/6.png",
         "service_name": "Appliance Repair",
         "service_description": "Appliance Wizards specializes in appliance repair services, resolving issues with your malfunctioning appliances efficiently. Our experienced technicians are trained to diagnose and fix a wide range of appliance problems, from refrigerators and dishwashers to ovens and washing machines. With prompt service and genuine parts, we restore the functionality of your appliances, minimizing downtime and inconvenience. Don't let appliance issues disrupt your routine—trust Appliance Wizards for fast and reliable repairs.",

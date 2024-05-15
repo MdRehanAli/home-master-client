@@ -27,8 +27,6 @@ const Header = () => {
                     navigation
                     pagination={{ clickable: true }}
                     scrollbar={{ draggable: true }}
-                    onSwiper={(swiper) => console.log(swiper)}
-                    onSlideChange={() => console.log('slide change')}
                 >
                     <SwiperSlide className='relative'>
                         <img src={img1} alt="img1" className='w-full rounded-xl max-h-screen' />
