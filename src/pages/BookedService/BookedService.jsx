@@ -12,7 +12,6 @@ const BookedService = () => {
     const handleBookService = event => {
         event.preventDefault()
         const form = event.target
-        const name = form.name.value
         const date = form.date.value
         const email = user?.email
         const id = form._id
@@ -29,7 +28,7 @@ const BookedService = () => {
 
         console.log(booking)
 
-        fetch('http://localhost:5000/services/service', {
+        fetch('http://localhost:5000/bookings', {
             method: 'POST',
             headers: {
                 'content-type': 'application/json'

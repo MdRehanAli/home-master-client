@@ -1,9 +1,19 @@
 import { Link, NavLink } from 'react-router-dom';
 import logo from '../../../../src/assets/logo/logo.png'
-import { useEffect, useState } from 'react';
+import { useContext, useEffect, useState } from 'react';
 import { IoMoon, IoSunnyOutline } from 'react-icons/io5';
+import { AuthContext } from '../../../providers/AuthProvider';
 
 const Navbar = () => {
+
+    const { user, logOut } = useContext(AuthContext)
+
+    const handleLogOut = () => {
+        logOut()
+            .then()
+            .cath(error => console.log(error))
+    }
+
 
     const [darkMode, setDarkMode] = useState(false)
 
@@ -28,7 +38,7 @@ const Navbar = () => {
                 <ul className="p-2">
                     <li><NavLink to="/addService"> Add Service </NavLink></li>
                     <li><NavLink to="/manageService"> Manage Service </NavLink></li>
-                    <li><NavLink to="/bookedServices"> Booked Services </NavLink></li>
+                    <li><NavLink to="/bookedService"> Booked Services </NavLink></li>
                     <li><NavLink to="/serviceToDo"> Service To Do </NavLink></li>
                 </ul>
             </details>
@@ -63,7 +73,8 @@ const Navbar = () => {
                     }}>
                         {darkMode ? <IoSunnyOutline /> : <IoMoon />}
                     </button>
-                    <Link to="/login" className="btn hover:bg-orange-400">Login</Link>
+                    {user?.email ? <li><button onClick={handleLogOut} className="btn hover:bg-orange-400">Logout</button></li>
+                        : <Link to="/login" className="btn hover:bg-orange-400">Login</Link>}
                 </div>
             </div>
         </div>
