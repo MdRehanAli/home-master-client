@@ -4,6 +4,7 @@ import Home from "../pages/Home/Home/Home";
 import ErrorPage from "../pages/SharedPages/ErrorPage/ErrorPage";
 import Login from "../pages/Login/Login";
 import Registration from "../pages/Registration/Registration";
+import DetailsView from "../pages/DetailsView/DetailsView";
 
 const router = createBrowserRouter([
     {
@@ -24,6 +25,11 @@ const router = createBrowserRouter([
             {
                 path: '/registration',
                 element: <Registration></Registration>
+            },
+            {
+                path: '/service/:id',
+                element: <DetailsView></DetailsView>,
+                loader: ({params}) => fetch(`http://localhost:5000/services/${params.id}`),
             },
         ]
     },

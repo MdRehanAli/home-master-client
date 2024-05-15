@@ -1,8 +1,9 @@
+import { Link } from "react-router-dom";
 
 
 const ServicesCard = ({ service }) => {
 
-    const { service_image, service_name, service_description, service_provider_image, service_provider_name, service_price } = service
+    const {_id, service_image, service_name, service_description, service_provider_image, service_provider_name, service_price } = service
 
     return (
         <div className="p-5 dark:shadow-orange-400 shadow-2xl rounded-2xl">
@@ -23,7 +24,9 @@ const ServicesCard = ({ service }) => {
                 <p title={service_description} className="my-5 text-center">Description {service_description.slice(0, 100)}<span title={service_description}>.......</span> </p>
                 <h3 className="font-bold text-center mb-6">Price: {service_price}</h3>
                 <div className="card-actions justify-center">
-                    <button className="btn btn-block btn-info hover:bg-orange-400">View Details</button>
+                    <Link to={`/service/${_id}`}>
+                        <button className="btn btn-block btn-info hover:bg-orange-400">View Details</button>
+                    </Link>
                 </div>
             </div>
         </div>
