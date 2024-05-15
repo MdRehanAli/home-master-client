@@ -3,12 +3,17 @@ import { Link } from "react-router-dom";
 
 
 const Login = () => {
+
+    const handleLogin = () => {
+        
+    }
+
     return (
         <div className="">
             <div className="md:w-3/4 lg:w-1/2 mx-auto">
                 <h2 className="text-3xl text-center">Login</h2>
 
-                <form>
+                <form onSubmit={handleLogin}>
                     <div className="form-control">
                         <label className="label">
                             <span className="">Email</span>
