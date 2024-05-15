@@ -6,6 +6,7 @@ import Login from "../pages/Login/Login";
 import Registration from "../pages/Registration/Registration";
 import DetailsView from "../pages/DetailsView/DetailsView";
 import BookedService from "../pages/BookedService/BookedService";
+import AllServices from "../pages/AllServices/AllServices";
 
 const router = createBrowserRouter([
     {
@@ -18,6 +19,10 @@ const router = createBrowserRouter([
             {
                 path: '/',
                 element: <Home></Home>,
+            },
+            {
+                path: '/allServices',
+                element: <AllServices></AllServices>,
             },
             {
                 path: '/login',
