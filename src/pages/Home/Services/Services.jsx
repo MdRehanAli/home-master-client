@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import ServicesCard from "./ServicesCard";
+import { Link } from "react-router-dom";
 
 
 const Services = () => {
@@ -19,10 +20,13 @@ const Services = () => {
                     <p className="w-4/5 md:w-3/5 mt-4 text-xl">From leaky faucets to full remodels, we have got you covered. Our expert team delivers top-notch repairs and renovations, ensuring your home is always in top shape. Trust us to bring your vision to life, one project at a time.</p>
                 </div>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-16">
                 {
                     services.map(service => <ServicesCard key={service._id} service = {service}></ServicesCard>)
                 }
+            </div>
+            <div className="flex justify-center mt-8">
+                <Link className=" btn btn-info hover:bg-orange-400" to="/services">View All Services</Link>
             </div>
         </div>
     );

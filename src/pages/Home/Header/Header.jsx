@@ -138,7 +138,6 @@ const Header = () => {
                             </div>
                         </div>
                     </SwiperSlide>
-                    ...
                 </Swiper>
             </div>
 
