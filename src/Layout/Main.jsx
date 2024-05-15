@@ -5,7 +5,7 @@ import Footer from "../pages/SharedPages/Footer/Footer";
 
 const Main = () => {
     return (
-        <div className="font-roboto">
+        <div className="font-roboto dark:bg-black dark:text-white">
             <Navbar></Navbar>
             <Outlet></Outlet>
             <Footer></Footer>

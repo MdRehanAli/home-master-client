@@ -4,7 +4,7 @@ import logo from '../../../../src/assets/logo/logo.png'
 
 const Footer = () => {
     return (
-        <div className='bg-neutral-300'>
+        <div className='bg-gray-700 dark:bg-white text-white dark:text-black'>
             <footer className="p-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 justify-between items-center gap-4">
                 <nav className='flex justify-around items-center text-center flex-col gap-2'>
                         <h6 className="font-bold">Services</h6>
@@ -35,7 +35,7 @@ const Footer = () => {
                     </nav>
             </footer>
             <footer>
-                <div className="footer px-10 py-4 border-t text-base-content border-base-300">
+                <div className="footer px-10 py-4 border-t  border-base-300">
                     <aside className="items-center grid-flow-col">
                         <img src={logo} alt="" />
                         <p>Home Masters Service Ltd. <br />Providing reliable services since 2024</p>
@@ -48,7 +48,7 @@ const Footer = () => {
                     </nav>
                 </div>
             </footer>
-            <div className="footer footer-center p-4 bg-neutral-300 text-base-content">
+            <div className="footer footer-center p-4 ">
                 <aside>
                     <p>Copyright © 2024 - All right reserved by Home Masters Service Ltd.</p>
                 </aside>

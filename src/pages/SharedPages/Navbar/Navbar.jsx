@@ -1,7 +1,23 @@
 import { Link, NavLink } from 'react-router-dom';
 import logo from '../../../../src/assets/logo/logo.png'
+import { useEffect, useState } from 'react';
+import { IoMoon, IoSunnyOutline } from 'react-icons/io5';
 
 const Navbar = () => {
+
+    const [darkMode, setDarkMode] = useState(false)
+
+    useEffect(() => {
+        if(darkMode){
+
+            document.documentElement.classList.add('dark')
+        }
+        else{
+            document.documentElement.classList.remove('dark')
+
+        }
+    }, [darkMode])
+
 
     const navlinks = <>
 
@@ -24,8 +40,8 @@ const Navbar = () => {
     </>
 
     return (
-        <div className='max-w-7xl mx-auto my-8 z-50 relative'>
-            <div className="navbar bg-base-100 ">
+        <div className='max-w-7xl mx-auto my-8 z-50 relative dark:bg-black dark:text-white'>
+            <div className="navbar">
                 <div className="navbar-start">
                     <div className="dropdown">
                         <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -36,7 +52,7 @@ const Navbar = () => {
                         </ul>
                     </div>
                     <Link to="/" className='btn btn-ghost'>
-                        <img className='w-3/4' src={logo} alt="Logo" />
+                        <img className='w-3/4 dark:bg-orange-100 dark:bg-opacity-50' src={logo} alt="Logo" />
                     </Link>
                 </div>
                 <div className="navbar-center hidden lg:flex ">
@@ -45,7 +61,12 @@ const Navbar = () => {
                     </ul>
                 </div>
                 <div className="navbar-end">
-                    <a className="btn btn-outline hover:bg-orange-400">Login</a>
+                    <button className='text-4xl mr-3' onClick={() => {
+                        setDarkMode(!darkMode)
+                    }}>
+                        {darkMode ? <IoSunnyOutline /> : <IoMoon />}
+                    </button>
+                    <a className="btn hover:bg-orange-400">Login</a>
                 </div>
             </div>
         </div>
@@ -53,3 +74,9 @@ const Navbar = () => {
 };
 
 export default Navbar;
+{/* {
+    dark && <IoSunnyOutline />
+}
+{
+    dark && <IoMoon />
+} */}
