@@ -4,7 +4,7 @@ import { Link, useLoaderData } from 'react-router-dom';
 const DetailsView = () => {
 
     const service = useLoaderData()
-    const { _id, service_image, service_name, service_description, service_provider_image, service_provider_name, service_price } = service
+    const { service_image, service_name, service_description, service_provider_image, service_provider_name, service_price } = service
 
     return (
         <div className='max-w-7xl mx-auto my-16'>
@@ -26,7 +26,7 @@ const DetailsView = () => {
                     <p className="my-5 text-xl text-center"><span >Description:</span> {service_description}</p>
                     <h3 className="font-bold text-center mb-6 text-3xl">Price: {service_price}</h3>
                     <div className="card-actions justify-center">
-                        <Link to={`/service/${_id}`}>
+                        <Link to="/bookedService">
                             <button className="btn btn-xl btn-block btn-info hover:bg-orange-400">Book Now</button>
                         </Link>
                     </div>
