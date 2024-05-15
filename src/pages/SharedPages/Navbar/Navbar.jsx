@@ -8,11 +8,11 @@ const Navbar = () => {
     const [darkMode, setDarkMode] = useState(false)
 
     useEffect(() => {
-        if(darkMode){
+        if (darkMode) {
 
             document.documentElement.classList.add('dark')
         }
-        else{
+        else {
             document.documentElement.classList.remove('dark')
 
         }
@@ -20,7 +20,6 @@ const Navbar = () => {
 
 
     const navlinks = <>
-
         <li><NavLink to="/">Home</NavLink></li>
         <li><NavLink to="/services">Services</NavLink></li>
         <li>
@@ -34,9 +33,7 @@ const Navbar = () => {
                 </ul>
             </details>
             <NavLink to="/dashboard"></NavLink>
-
         </li>
-
     </>
 
     return (
@@ -66,7 +63,7 @@ const Navbar = () => {
                     }}>
                         {darkMode ? <IoSunnyOutline /> : <IoMoon />}
                     </button>
-                    <a className="btn hover:bg-orange-400">Login</a>
+                    <Link to="/login" className="btn hover:bg-orange-400">Login</Link>
                 </div>
             </div>
         </div>
@@ -74,9 +71,3 @@ const Navbar = () => {
 };
 
 export default Navbar;
-{/* {
-    dark && <IoSunnyOutline />
-}
-{
-    dark && <IoMoon />
-} */}
