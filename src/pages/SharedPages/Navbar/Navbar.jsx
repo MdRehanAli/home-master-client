@@ -24,7 +24,7 @@ const Navbar = () => {
     </>
 
     return (
-        <div className='max-w-7xl mx-auto my-8'>
+        <div className='max-w-7xl mx-auto my-8 z-50 relative'>
             <div className="navbar bg-base-100 ">
                 <div className="navbar-start">
                     <div className="dropdown">
@@ -39,7 +39,7 @@ const Navbar = () => {
                         <img className='w-3/4' src={logo} alt="Logo" />
                     </Link>
                 </div>
-                <div className="navbar-center hidden lg:flex">
+                <div className="navbar-center hidden lg:flex ">
                     <ul className="menu menu-horizontal px-1">
                         {navlinks}
                     </ul>
