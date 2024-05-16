@@ -38,7 +38,8 @@ const Header = () => {
                                     <Marquee pauseOnHover={true} speed={50} className="text-2xl lg:text-5xl font-bold overflow-hidden">Building Dreams, Repairing Realities.
                                     </Marquee>
                                     </h3>
-                                    <p className='w-4/5 lg:w-3/5 text-center text-sm lg:text-xl'>Welcome to Home Master, your trusted partner in home improvement. From minor repairs to major renovations, we are here to bring your vision to life. With skilled craftsmen and a dedication to excellence, we will ensure your home is a place of comfort and pride. Lets get started!</p>
+                                    <p className='hidden md:inline  w-4/5 lg:w-3/5 text-center text-sm lg:text-xl'>Welcome to Home Master, your trusted partner in home improvement. From minor repairs to major renovations, we are here to bring your vision to life. With skilled craftsmen and a dedication to excellence, we will ensure your home is a place of comfort and pride. Lets Explore our works!</p>
+                                    <p className='md:hidden w-4/5 lg:w-3/5 text-center text-sm lg:text-xl'>Welcome to Home Master, your trusted partner in home improvement. Lets get our works!</p>
                                     <div className=''>
                                         <Link to="/allServices" className='btn btn-info hover:bg-orange-400 mr-5'>Our Services</Link>
                                     </div>

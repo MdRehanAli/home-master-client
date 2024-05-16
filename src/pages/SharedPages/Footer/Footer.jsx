@@ -40,8 +40,8 @@ const Footer = () => {
                         <img src={logo} alt="" />
                         <p>Home Masters Service Ltd. <br />Providing reliable services since 2024</p>
                     </aside>
-                    <nav className="md:place-self-center md:justify-self-end">
-                        <div className="grid grid-flow-col gap-4">
+                    <nav className="place-self-center md:justify-self-end ">
+                        <div className="flex gap-4">
                             <a target='_blank' className='text-3xl' href="https://www.facebook.com/profile.php?id=100050693322550&mibextid=ZbWKw"><FaFacebookSquare /></a>
                             <a target='_blank' className='text-3xl' href="https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.linkedin.com%2Fin%2Frehanali21%3Futm_source%3Dshare%26utm_campaign%3Dshare_via%26utm_content%3Dprofile%26utm_medium%3Dandroid_app%26fbclid%3DIwZXh0bgNhZW0CMTAAAR0YJMSd4l0e4X_mUVgfJ2Kw8Mge7eaLjRnni5pZFcSNIIGFSBIIn1G2NFQ_aem_AdVRZUPIiJoOaRstvhHwuKA8i3i_DIf5a5xBcHqndLR-8-bU-EU7sOeIZ4_v4e8PqIPiP8IpYDCMSRa2BzloL0jO&h=AT38ghlnGJaIJAQGhD99-QTJnV7dLY6vHqMEYmlGZ1qUre-0o8SQFLUWig1WSWzeJ2P0xKnArMzgaqe_fh4kkxlIoeRMJ5xE7wDJxrH01YzfkwBhnLLsfDVH1HCKf4bm6dREAg"><FaLinkedin /></a>
                         </div>

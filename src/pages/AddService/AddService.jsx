@@ -21,11 +21,11 @@ const AddService = () => {
         const providerImage = form.providerImage.value
 
 
-        const allService = { serviceImage, serviceName, price, serviceArea, description, providerName, providerImage, email}
+        const allService = { serviceImage, serviceName, price, serviceArea, description, providerName, providerImage, email }
 
         // console.log(allService)
 
-        fetch('https://home-masters-server.vercel.app/allServices', {
+        fetch('http://localhost:5000/allServices', {
             method: 'POST',
             headers: {
                 'content-type': 'application/json'
@@ -48,74 +48,77 @@ const AddService = () => {
     }
 
     return (
-        <div className="max-w-7xl mx-auto ">
+        <div className="max-w-7xl mx-auto shadow-2xl dark:shadow-orange-400 dark:bg-white rounded-3xl my-16">
             <Helmet>
                 <title>Home Masters | Add Service</title>
             </Helmet>
-            <form onSubmit={handleAddService} className="card-body">
-                            <div className="grid grid-cols-1 md:grid-cols-2  gap-6">
-                                <div className="form-control">
-                                    <label className="label">
-                                        <span className="label-text">Service Image</span>
-                                    </label>
-                                    <input name="serviceImage" type="text" placeholder="service Image" className="input input-bordered" required />
-                                </div>
-                                <div className="form-control">
-                                    <label className="label">
-                                        <span className="label-text">Service Name</span>
-                                    </label>
-                                    <input name="serviceName" type="text" placeholder="Service Name" className="input input-bordered" required />
-                                </div>
+            <div className="max-w-7xl mx-auto mt-16 pt-12">
+                <h1 className="text-5xl text-center text-orange-400">Add a Service</h1>
+            </div>
+            <form onSubmit={handleAddService} className="card-body ">
+                <div className="grid grid-cols-1 md:grid-cols-2  gap-6">
+                    <div className="form-control">
+                        <label className="label">
+                            <span className="label-text">Service Image</span>
+                        </label>
+                        <input name="serviceImage" type="text" placeholder="service Image" className="input input-bordered" required />
+                    </div>
+                    <div className="form-control">
+                        <label className="label">
+                            <span className="label-text">Service Name</span>
+                        </label>
+                        <input name="serviceName" type="text" placeholder="Service Name" className="input input-bordered" required />
+                    </div>
 
-                                <div className="form-control">
-                                    <label className="label">
-                                        <span className="label-text">Price</span>
-                                    </label>
-                                    <input type="text" name="price" placeholder="price" className="input input-bordered" required />
-                                </div>
+                    <div className="form-control">
+                        <label className="label">
+                            <span className="label-text">Price</span>
+                        </label>
+                        <input type="text" name="price" placeholder="price" className="input input-bordered" required />
+                    </div>
 
-                                <div className="form-control">
-                                    <label className="label">
-                                        <span className="label-text">Service Area</span>
-                                    </label>
-                                    <input name="serviceArea" type="text" placeholder="Service Area" className="input input-bordered" required />
-                                </div>
+                    <div className="form-control">
+                        <label className="label">
+                            <span className="label-text">Service Area</span>
+                        </label>
+                        <input name="serviceArea" type="text" placeholder="Service Area" className="input input-bordered" required />
+                    </div>
 
-                                <div className="form-control">
-                                    <label className="label">
-                                        <span className="label-text">Description</span>
-                                    </label>
-                                    <input name="description" type="text" placeholder="Description" className="input input-bordered" required />
-                                </div>
+                    <div className="form-control">
+                        <label className="label">
+                            <span className="label-text">Description</span>
+                        </label>
+                        <input name="description" type="text" placeholder="Description" className="input input-bordered" required />
+                    </div>
 
-                                <div className="form-control">
-                                    <label className="label">
-                                        <span className="label-text">Email</span>
-                                    </label>
-                                    <input type="email" name="email" defaultValue={user?.email} placeholder="email" className="input input-bordered" required />
-                                </div>
+                    <div className="form-control">
+                        <label className="label">
+                            <span className="label-text">Email</span>
+                        </label>
+                        <input type="email" name="email" defaultValue={user?.email} placeholder="email" className="input input-bordered" required />
+                    </div>
 
-                                <div className="form-control">
-                                    <label className="label">
-                                        <span className="label-text">Provider Image</span>
-                                    </label>
-                                    <input type="text" name="providerImage" defaultValue={user?.photoURL} placeholder="Provider Image" className="input input-bordered" required />
-                                </div>
+                    <div className="form-control">
+                        <label className="label">
+                            <span className="label-text">Provider Image</span>
+                        </label>
+                        <input type="text" name="providerImage" defaultValue={user?.photoURL} placeholder="Provider Image" className="input input-bordered" required />
+                    </div>
 
-                                <div className="form-control">
-                                    <label className="label">
-                                        <span className="label-text">Provider name</span>
-                                    </label>
-                                    <input type="text" name="providerName" defaultValue={user?.displayName} placeholder="Provider name" className="input input-bordered" required />
-                                </div>
+                    <div className="form-control">
+                        <label className="label">
+                            <span className="label-text">Provider name</span>
+                        </label>
+                        <input type="text" name="providerName" defaultValue={user?.displayName} placeholder="Provider name" className="input input-bordered" required />
+                    </div>
 
 
 
-                            </div>
-                            <div className="form-control mt-6">
-                                <button className="btn btn-primary" type="submit">Add Service</button>
-                            </div>
-                        </form>
+                </div>
+                <div className="form-control mt-6">
+                    <button className="btn btn-primary" type="submit">Add Service</button>
+                </div>
+            </form>
         </div>
     );
 };
