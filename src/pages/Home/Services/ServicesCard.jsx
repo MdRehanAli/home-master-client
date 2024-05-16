@@ -1,12 +1,15 @@
 import { Link } from "react-router-dom";
+import AOS from 'aos';
+import 'aos/dist/aos.css'; 
 
+AOS.init();
 
 const ServicesCard = ({ service }) => {
 
     const {_id, service_image, service_name, service_description, service_provider_image, service_provider_name, service_price } = service
 
     return (
-        <div className="p-5 dark:shadow-orange-400 shadow-2xl rounded-2xl">
+        <div data-aos="flip-left" className="p-5 dark:shadow-orange-400 shadow-2xl rounded-2xl">
             <div className="flex flex-col md:flex-row justify-between gap-8">
                 <figure><img className="rounded-xl" src={service_image} alt="Services" /></figure>
                 <div className="">

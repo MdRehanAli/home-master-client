@@ -1,5 +1,6 @@
 
 import Header from "../Header/Header";
+import OurMasters from "../OurMasters/OurMasters";
 import Services from "../Services/Services";
 
 const Home = () => {
@@ -7,6 +8,7 @@ const Home = () => {
         <div>
             <Header></Header>
             <Services></Services>
+            <OurMasters></OurMasters>
         </div>
     );
 };
