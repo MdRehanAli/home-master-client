@@ -3,12 +3,30 @@ import logo from '../../../../src/assets/logo/logo.png'
 import { useContext, useEffect, useState } from 'react';
 import { IoMoon, IoSunnyOutline } from 'react-icons/io5';
 import { AuthContext } from '../../../providers/AuthProvider';
+import Swal from 'sweetalert2';
 
 const Navbar = () => {
 
     const { user, logOut } = useContext(AuthContext)
 
     const handleLogOut = () => {
+        Swal.fire({
+            title: "Are you sure, you want to logout?",
+            text: "You won't be able to revert this!",
+            icon: "warning",
+            showCancelButton: true,
+            confirmButtonColor: "#3085d6",
+            cancelButtonColor: "#d33",
+            confirmButtonText: "Yes, LogOut now!"
+        }).then((result) => {
+            if (result.isConfirmed) {
+                Swal.fire({
+                    title: "Logged Out Successfully!",
+                    text: "Click Login button for Login again",
+                    icon: "success"
+                });
+            }
+        });
         logOut()
             .then()
             .cath(error => console.log(error))
@@ -67,13 +85,31 @@ const Navbar = () => {
                     </ul>
                 </div>
                 <div className="navbar-end">
+
+                    <div tabIndex={0} role="button" className="btn btn-ghost btn-circle avatar">
+                        {
+                            user &&
+                            <div className="w-10 rounded-full">
+                                <img alt="Tailwind CSS Navbar component" src={user.photoURL} />
+                            </div>
+                        }
+                    </div>
+
                     <button className='text-4xl mr-3' onClick={() => {
                         setDarkMode(!darkMode)
                     }}>
                         {darkMode ? <IoSunnyOutline /> : <IoMoon />}
                     </button>
-                    {user?.email ? <li><button onClick={handleLogOut} className="btn hover:bg-orange-400">Logout</button></li>
-                        : <Link to="/login" className="btn hover:bg-orange-400">Login</Link>}
+
+                    {
+                        user?.email ?
+                            <Link to="/">
+                                <button onClick={handleLogOut} className="btn">Log Out</button>
+                            </Link>
+
+                            :
+                            <Link to="/login" className="btn hover:bg-orange-400">Login</Link>
+                    }
                 </div>
             </div>
         </div>

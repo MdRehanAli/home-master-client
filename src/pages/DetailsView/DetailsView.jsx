@@ -1,4 +1,5 @@
 
+import { Helmet } from 'react-helmet-async';
 import { Link, useLoaderData } from 'react-router-dom';
 
 const DetailsView = () => {
@@ -8,6 +9,9 @@ const DetailsView = () => {
 
     return (
         <div className='max-w-7xl mx-auto my-16'>
+            <Helmet>
+                <title>Home Masters | Details</title>
+            </Helmet>
             <div className="p-5 dark:shadow-orange-400 shadow-2xl rounded-2xl">
                 <div className="flex flex-col  justify-between gap-8">
                     <figure><img className="rounded-xl" src={service_image} alt="Services" /></figure>

@@ -1,11 +1,23 @@
-import { useContext } from "react";
-import { Link } from "react-router-dom";
+import { useContext, useState } from "react";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { AuthContext } from "../../providers/AuthProvider";
+import { FaEyeSlash, FaRegEye } from "react-icons/fa";
+import { ToastContainer, toast } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
+import { Helmet } from "react-helmet-async";
 
 
 const Registration = () => {
+    const [showPassword, setShowPassword] = useState(false)
 
-    const {createUser} = useContext(AuthContext)
+    const { createUser } = useContext(AuthContext)
+
+
+    const location = useLocation()
+
+    const navigate = useNavigate()
+    console.log(location)
+
 
     const handleRegistration = event => {
         event.preventDefault();
@@ -16,16 +28,25 @@ const Registration = () => {
 
         console.log(name, email, password)
 
-        createUser(email, password)
-        .then(result => {
-            const user = result.user
-            console.log(user)
-        })
-        .catch(error => console.log(error))
+        createUser( email, password)
+            .then(result => {
+                const user = result.user
+                console.log(user)
+                
+                toast.success('Registration successfully!')
+                navigate(location?.state ? location.state : '/login')
+            })
+            .catch(error => {
+                console.log(error)
+                toast.error('Registration Failed!')
+            })
     }
 
     return (
         <div>
+            <Helmet>
+                <title>Home Masters | Registration</title>
+            </Helmet>
             <div className="">
                 <div className="md:w-3/4 lg:w-1/2 mx-auto border-4  p-12 rounded-2xl mb-16 shadow-2xl dark:shadow-orange-800">
                     <h2 className="text-5xl text-center">Registration</h2>
@@ -49,15 +70,20 @@ const Registration = () => {
                             </label>
                             <div className="relative">
                                 <input
-                                    type="password"
+                                    type={showPassword ? "text" : "password"}
                                     name="password" placeholder="password" className="input input-bordered w-full" required />
+                                    <span className="absolute top-3 end-4 text-2xl" onClick={() => setShowPassword(!showPassword)}>
+                                    {
+                                        showPassword ? <FaEyeSlash /> : <FaRegEye />
+                                    }
+                                </span>
                             </div>
                         </div>
                         <div className="form-control">
                             <label className="label">
                                 <span className="">Photo URL</span>
                             </label>
-                            <div className="relative">
+                            <div>
                                 <input
                                     type="text"
                                     name="photo_url" placeholder="photo_url" className="input input-bordered w-full" required />
@@ -73,6 +99,7 @@ const Registration = () => {
                     <p className="text-center mt-6">Already have an account?  <Link className="text-blue-700 font-semibold" to="/login">Login</Link> </p>
                 </div>
             </div>
+            <ToastContainer />
         </div>
     );
 };
