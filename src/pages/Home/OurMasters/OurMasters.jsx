@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import MastersCard from "./MastersCard";
+import Marquee from "react-fast-marquee";
 
 
 const OurMasters = () => {
@@ -19,11 +20,13 @@ const OurMasters = () => {
                     <p className="w-4/5 md:w-3/5 mt-4 text-xl">Meet our skilled team at Home Masters Ltd. We are dedicated to delivering top-notch home repairs with expertise and a smile. From plumbing to painting, we have got your back!</p>
                 </div>
             </div>
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-16">
-                {
-                    masters.map(masters => <MastersCard key={masters._id} masters = {masters}></MastersCard>)
-                }
-            </div>
+            <Marquee pauseOnHover>
+                <div className="flex gap-6 mt-16 justify-between">
+                    {
+                        masters.map(masters => <MastersCard key={masters._id} masters={masters}></MastersCard>)
+                    }
+                </div>
+            </Marquee>
         </div>
     );
 };

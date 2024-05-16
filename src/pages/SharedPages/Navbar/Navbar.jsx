@@ -50,17 +50,19 @@ const Navbar = () => {
     const navlinks = <>
         <li><NavLink to="/">Home</NavLink></li>
         <li><NavLink to="/allServices">All Services</NavLink></li>
-        <li>
-            <details>
-                <summary>Dashboard</summary>
-                <ul className="p-2">
-                    <li><NavLink to="/addService"> Add Service </NavLink></li>
-                    <li><NavLink to="/manageService"> Manage Service </NavLink></li>
-                    <li><NavLink to="/bookedService"> Booked Services </NavLink></li>
-                    <li><NavLink to="/serviceToDo"> Service To Do </NavLink></li>
-                </ul>
-            </details>
-        </li>
+        {
+            user && <li>
+                <details>
+                    <summary>Dashboard</summary>
+                    <ul className="p-2">
+                        <li><NavLink to="/addService"> Add Service </NavLink></li>
+                        <li><NavLink to="/manageService"> Manage Service </NavLink></li>
+                        <li><NavLink to="/bookedService"> Booked Services </NavLink></li>
+                        <li><NavLink to="/serviceToDo"> Service To Do </NavLink></li>
+                    </ul>
+                </details>
+            </li>
+        }
     </>
 
     return (

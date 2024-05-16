@@ -10,6 +10,7 @@ import AllServices from "../pages/AllServices/AllServices";
 import AddService from "../pages/AddService/AddService";
 import ManageService from "../pages/ManageService/ManageService";
 import ServiceToDo from "../pages/ServiceToDo/ServiceToDo";
+import PrivateRoutes from "./PrivateRoutes";
 
 const router = createBrowserRouter([
     {
@@ -29,15 +30,25 @@ const router = createBrowserRouter([
             },
             {
                 path: '/addService',
-                element: <AddService></AddService>,
+                element: <PrivateRoutes><AddService></AddService></PrivateRoutes>
             },
             {
                 path: '/manageService',
-                element: <ManageService></ManageService>,
+                element: <PrivateRoutes><ManageService></ManageService></PrivateRoutes>
             },
             {
                 path: '/serviceToDo',
-                element: <ServiceToDo></ServiceToDo>,
+                element: <PrivateRoutes><ServiceToDo></ServiceToDo></PrivateRoutes>,
+            },
+            {
+                path: '/service/:id',
+                element: <PrivateRoutes><DetailsView></DetailsView></PrivateRoutes>,
+                loader: ({params}) => fetch(`http://localhost:5000/services/${params.id}`),
+            },
+            {
+                path: '/bookedService',
+                element: <PrivateRoutes><BookedService></BookedService></PrivateRoutes>,
+                loader: ({params}) => fetch(`http://localhost:5000/services/service/${params.id}`),
             },
             {
                 path: '/login',
@@ -46,16 +57,6 @@ const router = createBrowserRouter([
             {
                 path: '/registration',
                 element: <Registration></Registration>
-            },
-            {
-                path: '/service/:id',
-                element: <DetailsView></DetailsView>,
-                loader: ({params}) => fetch(`http://localhost:5000/services/${params.id}`),
-            },
-            {
-                path: '/bookedService',
-                element: <BookedService></BookedService>,
-                loader: ({params}) => fetch(`http://localhost:5000/services/service/${params.id}`),
             },
         ]
     },
