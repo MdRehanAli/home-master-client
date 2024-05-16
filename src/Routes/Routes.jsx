@@ -7,6 +7,9 @@ import Registration from "../pages/Registration/Registration";
 import DetailsView from "../pages/DetailsView/DetailsView";
 import BookedService from "../pages/BookedService/BookedService";
 import AllServices from "../pages/AllServices/AllServices";
+import AddService from "../pages/AddService/AddService";
+import ManageService from "../pages/ManageService/ManageService";
+import ServiceToDo from "../pages/ServiceToDo/ServiceToDo";
 
 const router = createBrowserRouter([
     {
@@ -23,6 +26,18 @@ const router = createBrowserRouter([
             {
                 path: '/allServices',
                 element: <AllServices></AllServices>,
+            },
+            {
+                path: '/addService',
+                element: <AddService></AddService>,
+            },
+            {
+                path: '/manageService',
+                element: <ManageService></ManageService>,
+            },
+            {
+                path: '/serviceToDo',
+                element: <ServiceToDo></ServiceToDo>,
             },
             {
                 path: '/login',

@@ -26,7 +26,7 @@ const Services = () => {
                 }
             </div>
             <div className="flex justify-center mt-8">
-                <Link className=" btn btn-info hover:bg-orange-400" to="/services">View All Services</Link>
+                <Link className=" btn btn-info hover:bg-orange-400" to="/allServices">View All Services</Link>
             </div>
         </div>
     );
