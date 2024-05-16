@@ -54,7 +54,7 @@ const Navbar = () => {
             user && <li>
                 <details>
                     <summary>Dashboard</summary>
-                    <ul className="p-2">
+                    <ul className="p-2 dark:text-black">
                         <li><NavLink to="/addService"> Add Service </NavLink></li>
                         <li><NavLink to="/manageService"> Manage Service </NavLink></li>
                         <li><NavLink to="/bookedService"> Booked Services </NavLink></li>

@@ -11,6 +11,7 @@ import AddService from "../pages/AddService/AddService";
 import ManageService from "../pages/ManageService/ManageService";
 import ServiceToDo from "../pages/ServiceToDo/ServiceToDo";
 import PrivateRoutes from "./PrivateRoutes";
+import AllServicesDetails from "../pages/AllServices/AllServicesDetails";
 
 const router = createBrowserRouter([
     {
@@ -27,6 +28,12 @@ const router = createBrowserRouter([
             {
                 path: '/allServices',
                 element: <AllServices></AllServices>,
+                loader: () => fetch('https://home-masters-server.vercel.app/allServices')
+            },
+            {
+                path: '/allServices/:id',
+                element: <PrivateRoutes><AllServicesDetails></AllServicesDetails></PrivateRoutes>,
+                loader: ({params}) => fetch(`https://home-masters-server.vercel.app/allServices/${params.id}`),
             },
             {
                 path: '/addService',
@@ -43,12 +50,12 @@ const router = createBrowserRouter([
             {
                 path: '/service/:id',
                 element: <PrivateRoutes><DetailsView></DetailsView></PrivateRoutes>,
-                loader: ({params}) => fetch(`http://localhost:5000/services/${params.id}`),
+                loader: ({params}) => fetch(`https://home-masters-server.vercel.app/services/${params.id}`),
             },
             {
                 path: '/bookedService',
                 element: <PrivateRoutes><BookedService></BookedService></PrivateRoutes>,
-                loader: ({params}) => fetch(`http://localhost:5000/services/service/${params.id}`),
+                loader: ({params}) => fetch(`https://home-masters-server.vercel.app/services/service/${params.id}`),
             },
             {
                 path: '/login',

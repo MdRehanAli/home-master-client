@@ -28,7 +28,7 @@ const BookedService = () => {
 
         console.log(userInfo)
 
-        fetch('http://localhost:5000/bookings', {
+        fetch('https://home-masters-server.vercel.app/bookings', {
             method: 'POST',
             headers: {
                 'content-type': 'application/json'
@@ -37,7 +37,7 @@ const BookedService = () => {
         })
             .then(res => res.json())
             .then(data => {
-                console.log(data);
+                // console.log(data);
                 if (data.insertedId) {
                     alert('service book successfully')
                 }

@@ -12,7 +12,7 @@ import { Helmet } from "react-helmet-async";
 
 const Login = () => {
     const auth = getAuth(app)
-    console.log(app)
+    // console.log(app)
     const googleProvider = new GoogleAuthProvider();
 
     const handleGoogleSignIn = () => {
@@ -48,7 +48,7 @@ const Login = () => {
         signIn(email, password)
             .then(result => {
                 const user = result.user
-                console.log(user)
+                // console.log(user)
                 toast.success('Login Successfully!')
                 navigate(location?.state ? location.state : '/')
             })

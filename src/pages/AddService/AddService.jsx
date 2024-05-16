@@ -23,9 +23,9 @@ const AddService = () => {
 
         const allService = { serviceImage, serviceName, price, serviceArea, description, providerName, providerImage, email}
 
-        console.log(allService)
+        // console.log(allService)
 
-        fetch('http://localhost:5000/allService', {
+        fetch('https://home-masters-server.vercel.app/allServices', {
             method: 'POST',
             headers: {
                 'content-type': 'application/json'
@@ -34,7 +34,7 @@ const AddService = () => {
         })
             .then(res => res.json())
             .then(data => {
-                console.log(data);
+                // console.log(data);
                 if (data.insertedId) {
                     Swal.fire({
                         title: 'Added Successfully',
