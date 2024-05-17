@@ -32,7 +32,7 @@ const Header = () => {
                         <img src={img1} alt="img1" className='w-full rounded-xl max-h-screen' />
                         <div className="absolute w-full h-full left-0  top-0  bg-gradient-to-r from-[#151515] to-[rgba(21, 21, 21, 0.00)] rounded-xl">
                             <div className='flex justify-center items-center h-full w-full'>
-                                <div className='text-white space-y-10 flex items-center flex-col justify-center'>
+                                <div className='text-white space-y-4 lg:space-y-10 flex items-center flex-col justify-center'>
                                     <h2></h2>
                                     <h3 className='w-3/5 lg:w-1/2'>
                                     <Marquee pauseOnHover={true} speed={50} className="text-2xl lg:text-5xl font-bold overflow-hidden">Building Dreams, Repairing Realities.

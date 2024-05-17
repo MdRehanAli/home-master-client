@@ -25,11 +25,12 @@ const Navbar = () => {
                     text: "Click Login button for Login again",
                     icon: "success"
                 });
+                logOut()
+                    .then()
+                    .cath(error => console.log(error))
             }
         });
-        logOut()
-            .then()
-            .cath(error => console.log(error))
+
     }
 
 
