@@ -54,7 +54,7 @@ const Navbar = () => {
             user && <li>
                 <details>
                     <summary>Dashboard</summary>
-                    <ul className="p-2">
+                    <ul className="p-2  lg:text-black lg:bg-white">
                         <li><NavLink to="/addService"> Add Service </NavLink></li>
                         <li><NavLink to="/manageService"> Manage Service </NavLink></li>
                         <li><NavLink to="/bookedService"> Booked Services </NavLink></li>
@@ -66,23 +66,23 @@ const Navbar = () => {
     </>
 
     return (
-        <div className='max-w-7xl mx-auto my-8 z-50 relative dark:bg-black dark:text-white'>
+        <div className='max-w-7xl mx-auto pt-8 mb-12 z-50 relative dark:bg-black dark:text-white'>
             <div className="navbar">
                 <div className="navbar-start">
                     <div className="dropdown">
                         <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
                             <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h8m-8 6h16" /></svg>
                         </div>
-                        <ul tabIndex={0} className="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow rounded-box w-52 dark:text-black dark:bg-white">
+                        <ul tabIndex={0} className="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow rounded-box w-52 dark:text-black dark:bg-white text-black bg-white">
                             {navlinks}
                         </ul>
                     </div>
                     <Link to="/" className='btn btn-ghost'>
-                        <img className='w-3/4 dark:bg-orange-100 dark:bg-opacity-50' src={logo} alt="Logo" />
+                        <img className='w-3/4 dark:bg-orange-100 dark:bg-opacity-50 ' src={logo} alt="Logo" />
                     </Link>
                 </div>
                 <div className="navbar-center hidden lg:flex ">
-                    <ul className="menu menu-horizontal px-1 dark:text-black dark:bg-white">
+                    <ul className="menu menu-horizontal px-1">
                         {navlinks}
                     </ul>
                 </div>

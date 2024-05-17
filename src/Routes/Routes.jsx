@@ -41,7 +41,8 @@ const router = createBrowserRouter([
             },
             {
                 path: '/manageService',
-                element: <PrivateRoutes><ManageService></ManageService></PrivateRoutes>
+                element: <PrivateRoutes><ManageService></ManageService></PrivateRoutes>,
+                loader: () => fetch('http://localhost:5000/allServices')
             },
             {
                 path: '/serviceToDo',
