@@ -36,11 +36,7 @@ const router = createBrowserRouter([
                 element: <PrivateRoutes><AllServicesDetails></AllServicesDetails></PrivateRoutes>,
                 loader: ({params}) => fetch(`http://localhost:5000/allServices/${params.id}`),
             },
-            {
-                path: '/UpdateService/:id',
-                element: <UpdateServices></UpdateServices>,
-                loader: ({params}) => fetch(`http://localhost:5000/allServices/${params.id}`),
-            },
+            
             {
                 path: '/addService',
                 element: <PrivateRoutes><AddService></AddService></PrivateRoutes>
@@ -49,6 +45,11 @@ const router = createBrowserRouter([
                 path: '/manageService',
                 element: <PrivateRoutes><ManageService></ManageService></PrivateRoutes>,
                 loader: () => fetch('http://localhost:5000/allServices')
+            },
+            {
+                path: '/UpdatedService/:id',
+                element: <UpdateServices></UpdateServices>,
+                loader: ({params}) => fetch(`http://localhost:5000/allServices/${params.id}`),
             },
             {
                 path: '/serviceToDo',

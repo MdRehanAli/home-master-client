@@ -24,7 +24,6 @@ const ServicesCard = ({ service }) => {
             </div>
             <div className="px-12 mb-6">
                 <h2 className="font-bold text-2xl text-center mt-8">Service Name: {service_name}</h2>
-                <p title={service_description} className="my-5 text-center">Description {service_description.slice(0, 100)}<span title={service_description}>.......</span> </p>
                 <h3 className="font-bold text-center mb-6">Price: {service_price}</h3>
                 <div className="card-actions justify-center">
                     <Link to={`/service/${_id}`}>

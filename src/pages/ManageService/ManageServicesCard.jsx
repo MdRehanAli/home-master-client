@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 import Swal from "sweetalert2";
 
 
-const ManageServicesCard = ({ manageService }) => {
+const ManageServicesCard = ({ manageService, manageServices, setManageServices }) => {
 
     const { _id, serviceImage, serviceName, price, serviceArea, description, providerName, providerImage, email } = manageService
 
@@ -33,6 +33,8 @@ const ManageServicesCard = ({ manageService }) => {
                                 text: "Your service has been deleted.",
                                 icon: "success"
                             });
+                            const remainingServices = manageServices.filter(services => services._id !== _id)
+                            setManageServices(remainingServices)
                         }
                     })
             }
@@ -63,7 +65,7 @@ const ManageServicesCard = ({ manageService }) => {
                 </div>
                 <div className="flex flex-row lg:flex-col justify-center gap-6 items-center border-orange-400 lg:border-l-2 pl-4 lg:py-16">
                     <div className="card-actions justify-center">
-                        <Link to={`/UpdateService/${_id}`}>
+                        <Link to={`/updatedService/${_id}`}>
 
                             <button className="btn text-white btn-block btn-success hover:bg-orange-400"><span className="inline text-xl"><FaEdit /></span>Update</button>
                         </Link>
