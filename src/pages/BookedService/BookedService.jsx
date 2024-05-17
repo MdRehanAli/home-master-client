@@ -2,6 +2,7 @@
 import { useContext } from 'react';
 import { useLoaderData } from 'react-router-dom';
 import { AuthContext } from '../../providers/AuthProvider';
+import { Helmet } from 'react-helmet-async';
 
 const BookedService = () => {
 
@@ -47,6 +48,17 @@ const BookedService = () => {
 
     return (
         <div className='max-w-7xl mx-auto '>
+            <Helmet>
+                <title>Home Masters | Booked Services</title>
+            </Helmet>
+            <div className="max-w-7xl mx-auto my-16">
+                <h1 className="text-5xl text-center">All Our Services</h1>
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-16">
+                    {
+                        // allServices.map(allService => <AllServicesCard key={allService._id} allService={allService}></AllServicesCard>)
+                    }
+                </div>
+            </div>
             <h1 className="text-center text-3xl">Booking our service</h1>
 
             <form onSubmit={handleBookService} className="card-body">

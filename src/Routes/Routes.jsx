@@ -12,6 +12,7 @@ import ManageService from "../pages/ManageService/ManageService";
 import ServiceToDo from "../pages/ServiceToDo/ServiceToDo";
 import PrivateRoutes from "./PrivateRoutes";
 import AllServicesDetails from "../pages/AllServices/AllServicesDetails";
+import UpdateServices from "../pages/UpdateService/UpdateServices";
 
 const router = createBrowserRouter([
     {
@@ -33,6 +34,11 @@ const router = createBrowserRouter([
             {
                 path: '/allServices/:id',
                 element: <PrivateRoutes><AllServicesDetails></AllServicesDetails></PrivateRoutes>,
+                loader: ({params}) => fetch(`http://localhost:5000/allServices/${params.id}`),
+            },
+            {
+                path: '/UpdateService/:id',
+                element: <UpdateServices></UpdateServices>,
                 loader: ({params}) => fetch(`http://localhost:5000/allServices/${params.id}`),
             },
             {

@@ -63,7 +63,7 @@ const ManageServicesCard = ({ manageService }) => {
                 </div>
                 <div className="flex flex-row lg:flex-col justify-center gap-6 items-center border-orange-400 lg:border-l-2 pl-4 lg:py-16">
                     <div className="card-actions justify-center">
-                        <Link to={`/manageService/${_id}`}>
+                        <Link to={`/UpdateService/${_id}`}>
 
                             <button className="btn text-white btn-block btn-success hover:bg-orange-400"><span className="inline text-xl"><FaEdit /></span>Update</button>
                         </Link>
