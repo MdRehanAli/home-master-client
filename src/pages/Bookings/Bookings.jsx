@@ -2,6 +2,7 @@ import { useContext, useEffect, useState } from "react";
 import { AuthContext } from "../../providers/AuthProvider";
 import BookingCard from "./BookingCard";
 import { Helmet } from "react-helmet-async";
+import axios from "axios";
 
 
 const Bookings = () => {
@@ -11,9 +12,13 @@ const Bookings = () => {
     const url = `http://localhost:5000/bookings?userEmail=${user?.email}`
 
     useEffect(() => {
-        fetch(url)
-            .then(res => res.json())
-            .then(data => setBookings(data))
+        // fetch(url)
+        //     .then(res => res.json())
+        //     .then(data => setBookings(data))
+        axios.get(url, {withCredentials: true})
+        .then(res => {
+            setBookings(res.data)
+        })
     }, [url])
 
     if(bookings.length === 0) {
