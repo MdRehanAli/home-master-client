@@ -1,6 +1,6 @@
 
 import { Helmet } from 'react-helmet-async';
-import { Link, useLoaderData } from 'react-router-dom';
+import { useLoaderData } from 'react-router-dom';
 
 const DetailsView = () => {
 
@@ -29,11 +29,6 @@ const DetailsView = () => {
                 <div className="px-12 mb-6">
                     <p className="my-5 text-xl text-center"><span >Description:</span> {service_description}</p>
                     <h3 className="font-bold text-center mb-6 text-3xl">Price: {service_price}</h3>
-                    {/* <div className="card-actions justify-center">
-                        <Link to="">
-                            <button className="btn btn-xl btn-block btn-info hover:bg-orange-400">Book Now</button>
-                        </Link>
-                    </div> */}
                 </div>
             </div>
         </div>

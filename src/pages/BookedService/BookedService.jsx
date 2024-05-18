@@ -98,7 +98,7 @@ const BookedService = () => {
                         <label className="label">
                             <span className="label-text">Provider Email</span>
                         </label>
-                        <input type="email" name="providerEmail" readOnly defaultValue={providerEmail} placeholder="email" className="input input-bordered" required />
+                        <input type="email" name="providerEmail" readOnly defaultValue={providerEmail} placeholder="Provider Email" className="input input-bordered" required />
                     </div>
 
                     <div className="form-control">
@@ -119,7 +119,7 @@ const BookedService = () => {
                         <label className="label">
                             <span className="label-text">Current User name</span>
                         </label>
-                        <input type="text" name="providerName" readOnly defaultValue={user?.displayName} placeholder="Provider name" className="input input-bordered" required />
+                        <input type="text" name="userName" readOnly defaultValue={user?.displayName} placeholder="Provider name" className="input input-bordered" required />
                     </div>
 
                     <div className="form-control">

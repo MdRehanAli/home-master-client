@@ -4,7 +4,7 @@ import { Link, useLoaderData } from "react-router-dom";
 
 const AllServicesDetails = () => {
     const allService = useLoaderData()
-    const {_id, serviceImage, serviceName, price, serviceArea, description, providerName, providerImage } = allService
+    const {_id, serviceImage, serviceName, price, serviceArea, description, providerName, providerImage, } = allService
     return (
         <div className='max-w-7xl mx-auto my-16'>
             <Helmet>
