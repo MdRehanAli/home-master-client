@@ -2,7 +2,7 @@
 
 const BookingCard = ({ booking }) => {
 
-    const { _id, bookId, serviceName, serviceImage, providerName, email, userEmail, userName, date, serviceArea, price } = booking
+    const { _id, bookId, serviceName, serviceImage, providerName, email, userEmail, userName, date, serviceArea, price, status } = booking
 
     return (
         <tr>
@@ -51,13 +51,8 @@ const BookingCard = ({ booking }) => {
                 </div>
             </td>
             <td>
-                <div className="dropdown dropdown-hover">
-                    <div tabIndex={0} role="button" className="btn m-1">Status</div>
-                    <ul tabIndex={0} className="dropdown-content z-[1] menu p-2 shadow bg-base-100 rounded-box w-52">
-                        <li><a>Pending</a></li>
-                        <li><a>Working</a></li>
-                        <li><a>Completed</a></li>
-                    </ul>
+            <div>
+                    <div className="font-bold">{status}</div>
                 </div>
             </td>
         </tr>

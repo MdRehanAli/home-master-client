@@ -24,6 +24,7 @@ const BookedService = () => {
         const date = form.date.value
         const serviceArea = form.serviceArea.value
         const price = form.price.value
+        const status = form.status.value
 
         const book = {
             bookId: id,
@@ -36,6 +37,7 @@ const BookedService = () => {
             date,
             serviceArea,
             price,
+            status
         }
 
         console.log(book)
@@ -141,6 +143,13 @@ const BookedService = () => {
                             <span className="label-text">Price</span>
                         </label>
                         <input type="text" readOnly defaultValue={price} name="price" placeholder="price" className="input input-bordered" required />
+                    </div>
+
+                    <div className="form-control hidden">
+                        <label className="label">
+                            <span className="label-text">Status</span>
+                        </label>
+                        <input type="text" defaultValue={'pending'} name="status" placeholder="Status" className="input input-bordered" required />
                     </div>
 
                 </div>

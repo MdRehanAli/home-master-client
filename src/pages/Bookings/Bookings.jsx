@@ -1,6 +1,7 @@
 import { useContext, useEffect, useState } from "react";
 import { AuthContext } from "../../providers/AuthProvider";
 import BookingCard from "./BookingCard";
+import { Helmet } from "react-helmet-async";
 
 
 const Bookings = () => {
@@ -24,6 +25,9 @@ const Bookings = () => {
     return (
         
         <div className="max-w-7xl mx-auto">
+            <Helmet>
+                <title>Home Masters | Booked Service</title>
+            </Helmet>
             <h1 className="text-orange-400 text-3xl text-center mb-12">Bookings List: {bookings.length}</h1>
             <div className="overflow-x-auto">
                 <table className="table text-center">
