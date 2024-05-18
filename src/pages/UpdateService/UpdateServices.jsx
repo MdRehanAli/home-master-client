@@ -51,12 +51,12 @@ const UpdateServices = () => {
     }
 
     return (
-        <div className="max-w-7xl mx-auto my-16">
+        <div className="max-w-7xl mx-auto shadow-2xl dark:shadow-orange-400 dark:text-black dark:bg-white rounded-3xl my-16">
             <Helmet>
                 <title>Home Masters | Update Services</title>
             </Helmet>
-            <div>
-                <h1 className="text-5xl text-center">Update Your Service </h1>
+            <div className="max-w-7xl mx-auto mt-16 pt-12">
+                <h1 className="text-5xl text-center text-orange-400">Update your Services</h1>
             </div>
             <form onSubmit={handleUpdateService} className="card-body ">
                 <div className="grid grid-cols-1 md:grid-cols-2  gap-6">
