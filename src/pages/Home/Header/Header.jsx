@@ -19,7 +19,7 @@ import { Link } from 'react-router-dom';
 const Header = () => {
     return (
         <div className='z-0'>
-            <div className='relative max-w-7xl mx-auto'>
+            <div className='relative max-w-7xl mx-auto divider-hor'>
                 <Swiper
                     modules={[Navigation, Pagination, Scrollbar, A11y]}
                     spaceBetween={20}

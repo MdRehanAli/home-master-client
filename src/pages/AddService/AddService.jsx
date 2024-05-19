@@ -25,7 +25,7 @@ const AddService = () => {
 
         // console.log(allService)
 
-        fetch('https://home-masters-server.vercel.app/allServices', {
+        fetch('http://localhost:5000/allServices', {
             method: 'POST',
             headers: {
                 'content-type': 'application/json'

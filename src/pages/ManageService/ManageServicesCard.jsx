@@ -21,7 +21,7 @@ const ManageServicesCard = ({ manageService, manageServices, setManageServices }
         }).then((result) => {
             if (result.isConfirmed) {
 
-                fetch(`https://home-masters-server.vercel.app/allServices/${_id}`, {
+                fetch(`http://localhost:5000/allServices/${_id}`, {
                     method: 'DELETE'
                 })
                     .then(res => res.json())

@@ -22,7 +22,7 @@ const Login = () => {
                 const user = result.user
                 console.log(user)
                 toast.success('Login Successfully!')
-                axios.post('https://home-masters-server.vercel.app/jwt', user, { withCredentials: true })
+                axios.post('http://localhost:5000/jwt', user, { withCredentials: true })
                     .then(res => {
                         console.log(res.data)
                         if (res.data.success) {
@@ -60,7 +60,7 @@ const Login = () => {
 
                 const user = { email };
 
-                axios.post('https://home-masters-server.vercel.app/jwt', user, { withCredentials: true })
+                axios.post('http://localhost:5000/jwt', user, { withCredentials: true })
                     .then(res => {
                         console.log(res.data)
                         if (res.data.success) {
