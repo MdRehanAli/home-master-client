@@ -2,6 +2,7 @@ import { useContext, useEffect, useState } from "react";
 import { Helmet } from "react-helmet-async";
 import { AuthContext } from "../../providers/AuthProvider";
 import ServiceToDoCard from "./ServiceToDoCard";
+import axios from "axios";
 
 
 const ServiceToDo = () => {
@@ -12,9 +13,10 @@ const ServiceToDo = () => {
     const url = `http://localhost:5000/bookings?userEmail=${user?.email}`
 
     useEffect(() => {
-        fetch(url)
-            .then(res => res.json())
-            .then(data => setBookings(data))
+        axios.get(url, {withCredentials: true})
+        .then(res => {
+            setBookings(res.data)
+        })
     }, [url])
 
     if(bookings.length === 0) {
@@ -50,7 +52,7 @@ const ServiceToDo = () => {
     return (
         <div className="max-w-7xl mx-auto">
             <Helmet>
-                <title>Home Masters | Booked Service</title>
+                <title>Home Masters | Service Status</title>
             </Helmet>
             <h1 className="text-orange-400 text-3xl text-center mb-12">Bookings List: {bookings.length}</h1>
             <div className="overflow-x-auto">

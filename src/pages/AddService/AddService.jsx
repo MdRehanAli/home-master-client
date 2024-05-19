@@ -48,7 +48,7 @@ const AddService = () => {
     }
 
     return (
-        <div className="max-w-7xl mx-auto shadow-2xl dark:shadow-orange-400 dark:bg-white rounded-3xl my-16">
+        <div className="max-w-7xl mx-auto shadow-2xl dark:shadow-orange-400 dark:text-black dark:bg-white rounded-3xl my-16">
             <Helmet>
                 <title>Home Masters | Add Service</title>
             </Helmet>

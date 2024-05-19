@@ -22,7 +22,13 @@ const Login = () => {
                 const user = result.user
                 console.log(user)
                 toast.success('Login Successfully!')
-                navigate(location?.state ? location.state : '/')
+                axios.post('http://localhost:5000/jwt', user, { withCredentials: true })
+                    .then(res => {
+                        console.log(res.data)
+                        if (res.data.success) {
+                            navigate(location?.state ? location.state : '/')
+                        }
+                    })
             })
             .catch(error => {
                 console.log('error', error.message)
@@ -51,20 +57,20 @@ const Login = () => {
                 const loggedInUser = result.user
                 console.log(loggedInUser)
                 toast.success('Login Successfully!')
-                
-                const user = {email};
 
-                axios.post('http://localhost:5000/jwt', user, {withCredentials: true})
-                .then(res => {
-                    console.log(res.data)
-                    if(res.data.success){
-                        navigate(location?.state ? location.state : '/')
-                    }
-                })
+                const user = { email };
+
+                axios.post('http://localhost:5000/jwt', user, { withCredentials: true })
+                    .then(res => {
+                        console.log(res.data)
+                        if (res.data.success) {
+                            navigate(location?.state ? location.state : '/')
+                        }
+                    })
 
 
             })
-            .catch(error =>{ 
+            .catch(error => {
                 console.log(error)
                 toast.error('Login Failed!')
             })
@@ -83,7 +89,7 @@ const Login = () => {
                         <label className="label">
                             <span className="">Email</span>
                         </label>
-                        <input type="email" name="email" placeholder="email" className="input input-bordered" required />
+                        <input type="email" name="email" placeholder="email" className="text-black input input-bordered" required />
                     </div>
                     <div className="form-control">
                         <label className="label">
@@ -92,7 +98,7 @@ const Login = () => {
                         <div className="relative">
                             <input
                                 type={showPassword ? "text" : "password"}
-                                name="password" placeholder="password" className="input input-bordered w-full" required />
+                                name="password" placeholder="password" className="text-black input input-bordered w-full" required />
                             <span className="absolute top-3 end-4 text-2xl" onClick={() => setShowPassword(!showPassword)}>
                                 {
                                     showPassword ? <FaEyeSlash /> : <FaRegEye />
@@ -100,10 +106,10 @@ const Login = () => {
                             </span>
                         </div>
                         <label className="label">
-                            <a href="#" className=" link link-hover">Forgot password?</a>
+                            <a href="#" className=" link link-hover mt-4">Forgot password?</a>
                         </label>
                     </div>
-                    <div className="form-control mt-6">
+                    <div className="form-control mt-2">
                         <button className="btn bg-gray-500 hover:bg-orange-400">Login</button>
                     </div>
                     <div className="flex gap-4">

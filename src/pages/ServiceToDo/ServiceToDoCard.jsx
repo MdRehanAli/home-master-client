@@ -54,12 +54,12 @@ const ServiceToDoCard = ({ booking, handleStatus }) => {
                 {
                     status === 'pending' ?  <span className="font-bold text-primary">Confirmed</span> :
 
-                    <div className="dropdown dropdown-hover">
-                        <div onClick={() => handleStatus(_id)} tabIndex={0} role="button" className="btn m-1">Status</div>
-                        <ul tabIndex={0} className="dropdown-content z-[1] menu p-2 shadow bg-base-100 rounded-box w-52">
-                            <li><a>Pending</a></li>
-                            <li><a>Working</a></li>
-                            <li><a>Completed</a></li>
+                    <div className="dropdown dropdown-hover ">
+                        <div tabIndex={0} role="button" className="btn m-1">Status</div>
+                        <ul tabIndex={0} className="dropdown-content z-[1] menu p-2 shadow bg-base-100 rounded-box w-52 dark:bg-black">
+                            <li><a  onClick={() => handleStatus(_id)} defaultChecked>Pending</a></li>
+                            <li><a  onClick={() => handleStatus(_id)} defaultChecked>Working</a></li>
+                            <li><a  onClick={() => handleStatus(_id)} defaultChecked>Completed</a></li>
                         </ul>
                     </div>
                 }

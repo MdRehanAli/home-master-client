@@ -56,13 +56,13 @@ const Registration = () => {
                             <label className="label">
                                 <span className="">Name</span>
                             </label>
-                            <input type="text" name="name" placeholder="name" className="input input-bordered" required />
+                            <input type="text" name="name" placeholder="name" className="text-black input input-bordered" required />
                         </div>
                         <div className="form-control">
                             <label className="label">
                                 <span className="">Email</span>
                             </label>
-                            <input type="email" name="email" placeholder="email" className="input input-bordered" required />
+                            <input type="email" name="email" placeholder="email" className="text-black input input-bordered" required />
                         </div>
                         <div className="form-control">
                             <label className="label">
@@ -71,7 +71,7 @@ const Registration = () => {
                             <div className="relative">
                                 <input
                                     type={showPassword ? "text" : "password"}
-                                    name="password" placeholder="password" className="input input-bordered w-full" required />
+                                    name="password" placeholder="password" className="text-black input input-bordered w-full" required />
                                     <span className="absolute top-3 end-4 text-2xl" onClick={() => setShowPassword(!showPassword)}>
                                     {
                                         showPassword ? <FaEyeSlash /> : <FaRegEye />
@@ -86,13 +86,13 @@ const Registration = () => {
                             <div>
                                 <input
                                     type="text"
-                                    name="photo_url" placeholder="photo_url" className="input input-bordered w-full" required />
+                                    name="photo_url" placeholder="photo_url" className="text-black input input-bordered w-full" required />
                             </div>
                             <label className="label">
-                                <a href="#" className=" link link-hover">Forgot password?</a>
+                                <a href="#" className=" link link-hover mt-4">Forgot password?</a>
                             </label>
                         </div>
-                        <div className="form-control mt-6">
+                        <div className="form-control mt-2">
                             <button className="btn bg-gray-500 hover:bg-orange-400">Registration</button>
                         </div>
                     </form>
