@@ -11,7 +11,7 @@ const AllServices = () => {
     const [allService, setAllService] = useState(ascending)
 
     useEffect(() => {
-        fetch(`http://localhost:5000/allServices?sort=${ascending? 'ascending': 'descending'}`, {credentials: "include"})
+        fetch(`https://home-masters-server.vercel.app/allServices?sort=${ascending? 'ascending': 'descending'}`, {credentials: "include"})
         .then(res => res.json())
         .then(data => setAllService(data))
     }, [ascending])
