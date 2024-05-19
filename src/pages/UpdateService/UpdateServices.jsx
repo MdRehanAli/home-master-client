@@ -29,7 +29,7 @@ const UpdateServices = () => {
 
         console.log(UpdatedService)
 
-        fetch(`http://localhost:5000/allServices/${_id}`, {
+        fetch(`https://home-masters-server.vercel.app/allServices/${_id}`, {
             method: 'PUT',
             headers: {
                 'content-type': 'application/json'

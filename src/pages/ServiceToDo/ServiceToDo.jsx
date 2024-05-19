@@ -10,7 +10,7 @@ const ServiceToDo = () => {
     const { user } = useContext(AuthContext)
     const [bookings, setBookings] = useState([])
 
-    const url = `http://localhost:5000/bookings?userEmail=${user?.email}`
+    const url = `https://home-masters-server.vercel.app/bookings?userEmail=${user?.email}`
 
     useEffect(() => {
         axios.get(url, {withCredentials: true})
@@ -27,7 +27,7 @@ const ServiceToDo = () => {
     }
 
     const handleStatus = id => {
-        fetch(`http://localhost:5000/bookings/${id}`, {
+        fetch(`https://home-masters-server.vercel.app/bookings/${id}`, {
             method: 'PATCH',
             headers: {
                 'content-type': 'application/json'

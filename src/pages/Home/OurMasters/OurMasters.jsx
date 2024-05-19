@@ -7,7 +7,7 @@ const OurMasters = () => {
 
     const [masters, setMasters] = useState([])
     useEffect(() => {
-        fetch('http://localhost:5000/services')
+        fetch('https://home-masters-server.vercel.app/services')
             .then(res => res.json())
             .then(data => setMasters(data))
     }, [])

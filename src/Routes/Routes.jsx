@@ -30,12 +30,12 @@ const router = createBrowserRouter([
             {
                 path: '/allServices',
                 element: <AllServices></AllServices>,
-                loader: () => fetch('http://localhost:5000/allServices')
+                loader: () => fetch('https://home-masters-server.vercel.app/allServices')
             },
             {
                 path: '/allServices/:id',
                 element: <PrivateRoutes><AllServicesDetails></AllServicesDetails></PrivateRoutes>,
-                loader: ({params}) => fetch(`http://localhost:5000/allServices/${params.id}`),
+                loader: ({params}) => fetch(`https://home-masters-server.vercel.app/allServices/${params.id}`),
             },
             
             {
@@ -45,12 +45,12 @@ const router = createBrowserRouter([
             {
                 path: '/manageService',
                 element: <PrivateRoutes><ManageService></ManageService></PrivateRoutes>,
-                loader: () => fetch('http://localhost:5000/allServices')
+                loader: () => fetch('https://home-masters-server.vercel.app/allServices')
             },
             {
                 path: '/updatedService/:id',
                 element: <PrivateRoutes><UpdateServices></UpdateServices></PrivateRoutes>,
-                loader: ({params}) => fetch(`http://localhost:5000/allServices/${params.id}`),
+                loader: ({params}) => fetch(`https://home-masters-server.vercel.app/allServices/${params.id}`),
             },
             {
                 path: '/serviceToDo',
@@ -59,12 +59,12 @@ const router = createBrowserRouter([
             {
                 path: '/service/:id',
                 element: <PrivateRoutes><DetailsView></DetailsView></PrivateRoutes>,
-                loader: ({params}) => fetch(`http://localhost:5000/services/${params.id}`),
+                loader: ({params}) => fetch(`https://home-masters-server.vercel.app/services/${params.id}`),
             },
             {
                 path: '/bookedService/:id',
                 element: <PrivateRoutes><BookedService></BookedService></PrivateRoutes>,
-                loader: ({params}) => fetch(`http://localhost:5000/allServices/${params.id}`),
+                loader: ({params}) => fetch(`https://home-masters-server.vercel.app/allServices/${params.id}`),
             },
             {
                 path: '/bookings',
